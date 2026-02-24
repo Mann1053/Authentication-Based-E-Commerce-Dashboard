@@ -1,0 +1,5 @@
+{
+  "name": "VividVault Dashboard",
+  "description": "A secure, responsive e-commerce dashboard featuring authentication, product browsing, and cart management.",
+  "requestFramePermissions": []
+}
